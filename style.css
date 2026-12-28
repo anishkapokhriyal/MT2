@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f2f6fb;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #10294d;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+  background-color: white;
+  border: 3px solid #27507a;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+h1 {
+  margin: 0;
+  padding: 16px 24px;
+  background-color: #0d2b55;
+  color: white;
+  font-size: 24px;
+}
+
+.intro {
+  margin: 12px 24px;
+  color: #55657a;
+}
+
+form {
+  width: 90%;
+  max-width: 570px;
+  margin: 20px auto 0;
+  padding: 16px 40px;
+  background-color: #f8fbff;
+  border: 2px solid #c5d5e8;
+  border-radius: 10px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.row > label {
+  width: 160px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="file"],
+select,
+textarea,
+.gender {
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  padding: 5px 10px;
+  background-color: white;
+  border: 1px solid #9db7d4;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 13px;
+  color: #33475f;
+}
+
+textarea {
+  height: 55px;
+  resize: vertical;
+}
+
+.gender {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  margin: 16px 0 0 160px;
+}
+
+button {
+  width: 100px;
+  height: 34px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit {
+  background-color: #1976d2;
+}
+
+.reset {
+  background-color: #5a6b80;
+}
+
+/* For small screens */
+@media (max-width: 600px) {
+  form {
+    padding: 16px;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .row > label {
+    margin-bottom: 4px;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="date"],
+  input[type="file"],
+  select,
+  textarea,
+  .gender {
+    width: 100%;
+  }
+
+  .buttons {
+    margin-left: 0;
+    justify-content: center;
+  }
+}
